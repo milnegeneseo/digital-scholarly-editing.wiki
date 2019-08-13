@@ -1,0 +1,52 @@
+Here's a first pass at organizing our modules, proposed by Nick, with some minor modifications from Paul.
+
+## Module 1: Introduction
+
+*Leads: Beth, Caroline* \
+*Paul will write about why/how we've created these modules as OER*
+
+- What is scholarly editing?
+- The role of the scholarly editor
+- Traditional vs. digital scholarly editing 
+
+## Module 2: Designing a scholarly edition
+
+*Lead: Caroline*
+
+- Mission
+- Goals
+- Audience
+
+## Module 3: Text-encoding for digital scholarly editions
+
+*Leads: Nick, Elisa, Rebecca* \
+*Support (Thoreau examples) from Beth, Paul*
+
+- Data Modeling and TEI Customization/Schemas (Rebecca)
+- Transcription (what are major strategies and when/why implement different ones; Nick with help from a Thoreau scholar?)
+    - diplomatic approaches
+    - critical editing
+    - genetic editing (this one could be integrated with a history of the Thoreau texts, and maybe a more general module on textual criticism as it relates to Thoreau that Beth mentioned)
+- Annotation (Nick with help from a Thoreau scholar?) 
+    - textual annotations (when/how to explain transcription and editorial choices)
+    - contextual annotations (when/how to explain the contents or imports of content such as people, places, events, etc., as well as more abstract or complicated things like varius -isms and theories being discussed, etc.) 
+
+## Module 4: Processing marked-up content 
+
+*Leads: Elisa, Nick, Rebecca*
+	
+- generating indexes, tables of contents, etc. to create different views and uses for previously encoded content
+- centralizing references, such as placeography, personography, glossaries, etc. 
+- regex and upconverting documents using existing patterns and encoding
+- transforming TEI files into other formats (html, e-book, pdf, etc.) 
+- transforming TEI files into derivative works (timelines, maps, graphs, etc.) 
+
+## Module 5: Publishing a digital edition 
+
+Issues to consider for web publishing  
+    
+## Module 6: Suggestions for classroom use
+
+*Leads: Fiona, Rebecca*
+
+How to use the modules, teaching tips, TEI as pedagogical tool, example exercises, quizzes 
