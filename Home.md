@@ -1,1 +1,5 @@
-Welcome to the digital-scholarly-editing wiki!
+This is our space for thinking out loud together about our project.
+
+## Pages
+
+Module structure
