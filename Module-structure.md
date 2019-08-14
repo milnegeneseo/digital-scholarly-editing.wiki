@@ -2,7 +2,7 @@ Here's a first pass at organizing our modules, proposed by Nick, with some minor
 
 ## Module 1: Introduction
 
-*Leads: Beth, Caroline* \
+*Leads: Beth, Caroline, Fiona* \
 *Paul will write about why/how we've created these modules as OER*
 
 - What is scholarly editing?
@@ -11,7 +11,7 @@ Here's a first pass at organizing our modules, proposed by Nick, with some minor
 
 ## Module 2: Designing a scholarly edition
 
-*Lead: Caroline*
+*Leads: Beth, Caroline, Fiona*
 
 - Mission
 - Goals
@@ -47,6 +47,6 @@ Issues to consider for web publishing
     
 ## Module 6: Suggestions for classroom use
 
-*Leads: Fiona, Rebecca*
+*Leads: Fiona, Rebecca, Paul*
 
 How to use the modules, teaching tips, TEI as pedagogical tool, example exercises, quizzes 
