@@ -2,7 +2,7 @@
 
 A **plain text editor** is an application that allows you to create files that contain *only text*. These files don't contain hidden code that causes the text to be formatted in a particular way on your screen. 
 
-Hidden code of this sort operates behind the scenes in files created using word-processing software applications such as Microsoft Word or Google Docs. When you go to use the content of these files for other purposes --- for display on a web page, for example --- the hidden code usually comes along for the ride, potentially creating problems.
+Hidden code of this sort operates behind the scenes in files created using word-processing software applications such as Microsoft Word or Google Docs. When you go to use the content of these files for other purposes — for display on a web page, for example — the hidden code usually comes along for the ride, potentially creating problems.
 
 We want to write our modules for *Digital Scholarly Editing* using plain text so that the files will display as expected on the web, be easily transformable into other file formats such as HTML or XML, and be easily ported from our GitHub repository into other platforms, such as a learning management system.
 
@@ -34,6 +34,6 @@ You can find a good quick introduction to Markdown from its creator, Jon Gruber,
 
 In the years since Gruber first created Markdown, developers have taken the original code in a few different directions, resulting in different Markdown "flavors." You can learn about the specific conventions of GitHub-flavored Markdown [here](https://help.github.com/en/articles/basic-writing-and-formatting-syntax).
 
-One last thing: When you create files using Markdown, you'll need to attach the proper extension to them. Your filename should look like `my-great-file.md` or `my-great-file.markdown`. Attaching this extension will tell GitHub what to do with the file --- i.e., turn it into HTML --- and will also prompt your text editor to highlight your Markdown syntax (characters like `##` and `*`) in a color different from your content text, so you can easily tell syntax and text apart from each other.
+One last thing: When you create files using Markdown, you'll need to attach the proper extension to them. Your filename should look like `my-great-file.md` or `my-great-file.markdown`. Attaching this extension will tell GitHub what to do with the file — i.e., turn it into HTML — and will also prompt your text editor to highlight your Markdown syntax (characters like `##` and `*`) in a color different from your content text, so you can easily tell syntax and text apart from each other.
 
 
