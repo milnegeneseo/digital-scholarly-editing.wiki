@@ -17,7 +17,13 @@ Here's a first pass at organizing our modules, proposed by Nick, with some minor
 - Goals
 - Audience
 
-## Module 3: Text-encoding for digital scholarly editions
+## Module 3: Project management
+
+- Slack
+- Git and GitHub
+- Other tools
+
+## Module 4: Text-encoding for digital scholarly editions
 
 *Leads: Nick, Elisa, Rebecca* \
 *Support (Thoreau examples) from Beth, Paul*
@@ -31,7 +37,7 @@ Here's a first pass at organizing our modules, proposed by Nick, with some minor
     - textual annotations (when/how to explain transcription and editorial choices)
     - contextual annotations (when/how to explain the contents or imports of content such as people, places, events, etc., as well as more abstract or complicated things like varius -isms and theories being discussed, etc.) 
 
-## Module 4: Processing marked-up content 
+## Module 5: Processing marked-up content 
 
 *Leads: Elisa, Nick, Rebecca*
 	
@@ -41,11 +47,11 @@ Here's a first pass at organizing our modules, proposed by Nick, with some minor
 - transforming TEI files into other formats (html, e-book, pdf, etc.) 
 - transforming TEI files into derivative works (timelines, maps, graphs, etc.) 
 
-## Module 5: Publishing a digital edition 
+## Module 6: Publishing a digital edition 
 
 Issues to consider for web publishing  
     
-## Module 6: Suggestions for classroom use
+## Module 7: Suggestions for classroom use
 
 *Leads: Fiona, Rebecca, Paul*
 
