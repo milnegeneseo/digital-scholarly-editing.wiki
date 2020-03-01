@@ -22,11 +22,27 @@ will bring in the full page at 10% of its size, thus:
 
 To display a region of the image other than `full`, you can specify the coordinates of the region using absolute pixel values by replacing `full` with `x,y,w,h` where `x` = the number of pixels from the 0 position of the horizontal axis, `y` = the number of pixels from the 0 position of the vertical axis, `w` = the width of the region in pixels and `h` = the height of the region in pixels. (Note that the `x,y` coordinates `0,0` represent the upper *left* corner of the image, and that the upper left corner of the *image* is not the same as the upper left corner of the manuscript page, since the gray margin surrounding the page is part of the image.)
 
-So to display the bracketed and canceled passage on this page at 30% of its full size, we would call `https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/8/1150,6200,7000,2000/pct:30/0/default.jpg`, thus:
+So to display the bracketed and canceled passage on this page at 30% of its full size, we would want to call `https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/8/1150,6200,7000,2000/pct:30/0/default.jpg`, thus:
 
 ![Page region](https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/8/1130,6200,7000,2000/pct:30/0/default.jpg)
 
-The image that GitHub displays in the page is actually smaller than 30% and not large enough for close inspection, but we can link the embedded image to the URI, so that clicking on the embedded image takes a user to the URI itself. The link-with-image-reference is typed thus:
+However, the image that GitHub displays in the page is actually smaller than 30% and not large enough for close inspection. We can solve this problem by linking the embedded image to the URI, so that clicking on the embedded image takes a user to the URI itself. 
+
+The markdown syntax for referencing an image is
+
+`![Alt text](http://path/to/file)`
+
+The syntax for linking to a URI is
+
+`[Linked text](http://path/to/file)`
+
+We can combine these like so:
+
+`[![Alt text](http://path/to/file)](http://path/to/file)`
+
+The inner set of brackets (`[]`) surrounds the alt text for the image, while the outer set surrounds both alt text and image URI. The outer set is followed by the same URI, now used as the reference for the link.
+
+The link-with-image-reference for our selected region, then, is typed thus:
 
 `[![Page region](https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/8/1130,6200,7000,2000/pct:30/0/default.jpg)](https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/8/1130,6200,7000,2000/pct:30/0/default.jpg)`
 
