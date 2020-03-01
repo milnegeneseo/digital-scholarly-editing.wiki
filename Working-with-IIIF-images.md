@@ -22,15 +22,7 @@ To display a region of the image other than `full`, you can specify the coordina
 
 So to display the bracketed and canceled passage on this page at 30% of its full size, we would call `https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/8/1150,6200,7000,2000/pct:30/0/default.jpg`, thus:
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 ![Page region](https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/8/1130,6200,7000,2000/pct:30/0/default.jpg)
-=======
-![Page region](https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/8/1150,6200,7000,2000/pct:50/0/default.jpg)
->>>>>>> 7ce7c898d45dc8d2f545bccdd5b400255f88bed0
-=======
-![Page region](https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/8/1150,6200,7000,2000/pct:30/0/default.jpg)
->>>>>>> fcaa93a7337a7152d939d35c6fc7c4766a680682
 
 Determining the right coordinates for a region takes some finagling. If you download the image and open it in an image-viewing application such as Apple's Preview, you should be able to get approximate coordinates. You can then pop the URI-with-coordinates into your browser's location bar and, by repeatedly adjusting them and refreshing the browser, ascertain that you're capturing the desired region.
 
@@ -38,12 +30,4 @@ To rotate an image region, replace the `0` with the desired rotation (e.g., `90`
 
 For example, the URI `https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/434/800,737,1450,5870/pct:30/90/default.jpg` will bring up the region with coordinates `800,737,1450,5870` on p. 1 of the B-C Version (xml:id hm924v3n434 in the Google sheet manifest) rotated 90 degrees at 30%, making it easier to read what Thoreau has written vertically in the left margin:
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 ![Page region rotated 90 degrees](https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/434/800,737,1430,5870/pct:30/90/default.jpg)
-=======
-![Page region rotated 90 degrees](https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/434/800,737,1450,5870/pct:50/90/default.jpg)
->>>>>>> 7ce7c898d45dc8d2f545bccdd5b400255f88bed0
-=======
-![Page region rotated 90 degrees](https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/434/800,737,1450,5870/pct:30/90/default.jpg)
->>>>>>> fcaa93a7337a7152d939d35c6fc7c4766a680682
