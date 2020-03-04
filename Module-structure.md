@@ -25,8 +25,10 @@ Here's a first pass at organizing our modules, proposed by Nick, with some minor
 
 ## Module 4: Introducing the Text Encoding Initiative and Document Data Modeling 
 *Lead: Elisa
+
 *Support (Thoreau examples) from Beth, Paul, and the targeted sections of the TEI Guidelines*
-Fluid text TEI model vs. MS surface and zone. Discussion and examples and questions.
+
+-Fluid text TEI model vs. MS surface and zone. Discussion and examples and questions.
 
 
 ## Module 5: Text Encoding for digital scholarly editions
