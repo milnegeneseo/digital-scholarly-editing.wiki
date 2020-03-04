@@ -18,7 +18,7 @@ Here's a first pass at organizing our modules, proposed by Nick, with some minor
 - Audience
 
 ## Module 3: Project management
-
+- Collaboration! (We presuppose that digital scholarly work is usually / best done in collaboration.) 
 - Slack
 - Git and GitHub
 - Other tools
