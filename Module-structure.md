@@ -23,7 +23,13 @@ Here's a first pass at organizing our modules, proposed by Nick, with some minor
 - Git and GitHub
 - Other tools
 
-## Module 4: Text-encoding for digital scholarly editions
+## Module 4: Introducing the Text Encoding Initiative and Document Data Modeling 
+*Lead: Elisa
+*Support (Thoreau examples) from Beth, Paul, and the targeted sections of the TEI Guidelines*
+Fluid text TEI model vs. MS surface and zone. Discussion and examples and questions.
+
+
+## Module 5: Text Encoding for digital scholarly editions
 
 *Leads: Nick, Elisa, Rebecca* \
 *Support (Thoreau examples) from Beth, Paul*
@@ -37,7 +43,7 @@ Here's a first pass at organizing our modules, proposed by Nick, with some minor
     - textual annotations (when/how to explain transcription and editorial choices)
     - contextual annotations (when/how to explain the contents or imports of content such as people, places, events, etc., as well as more abstract or complicated things like varius -isms and theories being discussed, etc.) 
 
-## Module 5: Processing marked-up content 
+## Module 6: Processing marked-up content 
 
 *Leads: Elisa, Nick, Rebecca*
 	
@@ -47,11 +53,11 @@ Here's a first pass at organizing our modules, proposed by Nick, with some minor
 - transforming TEI files into other formats (html, e-book, pdf, etc.) 
 - transforming TEI files into derivative works (timelines, maps, graphs, etc.) 
 
-## Module 6: Publishing a digital edition 
+## Module 7: Publishing a digital edition 
 
 Issues to consider for web publishing  
     
-## Module 7: Suggestions for classroom use
+## Module 8: Suggestions for classroom use
 
 *Leads: Fiona, Rebecca, Paul*
 
