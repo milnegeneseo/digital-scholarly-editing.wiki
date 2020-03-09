@@ -25,7 +25,7 @@ Here's a first pass at organizing our modules, proposed by Nick, with some minor
 - Git and GitHub
 - Other tools
 
-## Module 4: Introducing the Text Encoding Initiative and Document Data Modeling 
+## Module 4: Introducing the Text Encoding Initiative and document data modeling 
 *Lead: Elisa*
 
 *Support (Thoreau examples) from Beth, Paul, and the targeted sections of the TEI Guidelines*
