@@ -6,3 +6,4 @@ This is our space for thinking out loud together about our project.
 - [Module structure](https://github.com/milnegeneseo/digital-scholarly-editing/wiki/Module-structure): A first pass at organizing the modules.
 - [Plain text editing with markdown](https://github.com/milnegeneseo/digital-scholarly-editing/wiki/Plain-text-editing-with-markdown): Basics of plain text editing and markdown
 - [Working with IIIF images](https://github.com/milnegeneseo/digital-scholarly-editing/wiki/Working-with-IIIF-images): Basic instructions for calling images from the IIIF API for display in GitHub
+- [Google sheet detailing image data](https://docs.google.com/spreadsheets/d/1wXReDHbE6ZIQWuEikgA-t--Z2wlG_Rp_N_FuC78kj8c/edit#gid=1938909689) for use and updating while encoding
