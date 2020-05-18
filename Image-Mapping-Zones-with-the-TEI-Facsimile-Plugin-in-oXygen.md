@@ -24,12 +24,17 @@ When the image is open, use your mouse to draw a rectangle around a portion of a
 ![Screen capture of image mapping to produce zone coordinates in TEI](https://github.com/milnegeneseo/digital-scholarly-editing/blob/master/images/teiFacsim-imageMappingZones.PNG)
 
 In the screen capture: red box drawn around `p. 468` on the image produces the following code:
-```
+```xml
  <zone ulx="83" uly="111" lrx="158" lry="173"/>
 ```
 
 Notice that the automatically generated `<zone/>` element is self-closed. Open it to encode the contents of this zone you have delineated.
 
+```xml
+ <zone ulx="83" uly="111" lrx="158" lry="173">
+      <!-- Add your markup of the contents of this zone here. -->
+</zone>
+```
 
 
 
