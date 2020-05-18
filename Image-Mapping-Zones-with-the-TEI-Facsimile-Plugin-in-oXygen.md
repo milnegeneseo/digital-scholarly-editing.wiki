@@ -35,7 +35,7 @@ Notice that the automatically generated `<zone/>` element is self-closed. Open i
       <!-- Add your markup of the contents of this zone here. -->
 </zone>
 ```
-
+When you are finished encoding your surface, the Digital Thoreau editors will run [an XSLT script](https://github.com/milnegeneseo/digital-scholarly-editing/blob/master/TEI_encode/IIIF-from-zoneMapping.xsl) to add a IIIF URL pointing directly to the zone you mapped on the page surface image that you encoded, so that the URL for the image-mapped region is part of the TEI encoding. Running this script will add a little more detail to your encoding. 
 
 
 
