@@ -4,7 +4,7 @@ This is our space for thinking out loud together about our project.
 
 ### Planning
 
-- &#x1F449; New! A [rough outline for the modules](modules-outline.md)
+- &#x1F449; New! A [rough outline for the modules](modules-outline)
 - [Module structure](https://github.com/milnegeneseo/digital-scholarly-editing/wiki/Module-structure): A first pass at organizing the modules.
 
 ### Resources
