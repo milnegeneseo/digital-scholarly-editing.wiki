@@ -24,7 +24,7 @@
     - TEI
         - What is it?
         - TEI basics
-    - Text editors
+    - Code editors and syntax checking
         - "Plain text"
         - Simple editors
             - Notepad
