@@ -26,7 +26,7 @@
         - TEI basics
     - Code editors and syntax checking
         - "Plain text"
-        - Simple editors
+        - Simple editors and cross-platform compatibility / accessibility
             - Notepad
             - TextEdit
             - Atom
