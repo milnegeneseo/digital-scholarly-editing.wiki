@@ -23,3 +23,4 @@ This is our space for thinking out loud together about our project.
 ### Other documentation
 
 - [File manifest from api](https://github.com/milnegeneseo/digital-scholarly-editing/wiki/File-manifest-from-api): Script for building a file manifest of all the MS images.
+- [XSLT for Written-Rewritten paragraph segs](https://github.com/milnegeneseo/digital-scholarly-editing/wiki/Written-Rewritten-Transformation)
