@@ -1,3 +1,5 @@
+# From Beth:
+
 For our purposes, I have considered that the sand foliage passages encompasses paragraphs 5 through 9 in "Spring." Its history is complicated, and writing a revision narrative is going to be fascinating.
 
 In each section below, I've given XML IDs for the leaf involved, even if sand foliage material occurs on only one page of that leaf. In the explanation following the XML IDs, I've noted which pages contain the sand foliage material. Here's a question: if the sand foliage material occupies only part of a page, should the entire page be transcribed or only the sand foliage stuff? My thought is that having the context is helpful, so I would vote for transcribing the entire page. This is relevant to Version A, where the passage is represented first by a cross-reference on the recto of a leaf. There I think it's useful to transcribe both pages of the leaf, so the reader can see the context into which Thoreau intended to insert this material.
