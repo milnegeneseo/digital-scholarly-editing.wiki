@@ -4,8 +4,12 @@ This is our space for thinking out loud together about our project.
 
 ### Planning
 
-- &#x1F449; New! A [rough outline for the modules](Modules-outline)
+- A [rough outline for the modules](Modules-outline)
 - [Module structure](https://github.com/milnegeneseo/digital-scholarly-editing/wiki/Module-structure): A first pass at organizing the modules.
+
+### Thinking
+
+-  &#x1F449; New! Beth on the [Sand foliage passage](Sand-Foliage)
 
 ### Resources
 
