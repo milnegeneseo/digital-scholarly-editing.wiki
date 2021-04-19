@@ -21,7 +21,7 @@ Here the `pct:10` in the URL specifies that the image should be viewed at 10% of
 
 When the image is open, use your mouse to draw a rectangle around a portion of an image you wish you isolate in its own TEI zone. As you draw the box, oXygen generates a `<zone>` element in your TEI document at the point where you last left your cursor in the code. Look for a new `<zone>` element in the TEI document with attributes `@ulx`, `@uly`, `@lrx`, and `@lry` with numerical values. These are referring to x and y (horizontal and vertical) pixel positions in the image for the upper left and bottom right corners of the rectangular zone you have demarked. Here is a screen capture of the process of isolating a marking in blue "p. 468" on a sample file:
 
-![Screen capture of image mapping to produce zone coordinates in TEI](https://github.com/milnegeneseo/digital-scholarly-editing/blob/master/images/teiFacsim-imageMappingZones.PNG)
+![Screen capture of image mapping to produce zone coordinates in TEI](https://github.com/milnegeneseo/digital-scholarly-editing/blob/master/docs/images/teiFacsim-imageMappingZones.PNG)
 
 In the screen capture: red box drawn around `p. 468` on the image produces the following code:
 ```xml
