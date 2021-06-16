@@ -28,3 +28,4 @@ This is our space for thinking out loud together about our project.
 
 - [File manifest from api](https://github.com/milnegeneseo/digital-scholarly-editing/wiki/File-manifest-from-api): Script for building a file manifest of all the MS images.
 - [XSLT for Written-Rewritten paragraph segs](https://github.com/milnegeneseo/digital-scholarly-editing/wiki/Written-Rewritten-Transformation)
+- [Search tool script](https://github.com/milnegeneseo/digital-scholarly-editing/wiki/Search-tool-script.md): Script for transforming a csv download from our [Google sheet for tracking image-text correspondences](https://docs.google.com/spreadsheets/d/1eJUlzPSLozEWouzyyDf4_t6W26OYMTDiJ0KhrHD5O3I/edit#gid=1938909689) to a csv suitable for uploading to the TablePress plugin running on the [Digital Thoreau website](https://digitalthoreau.org/manuscript-search-tool/)
