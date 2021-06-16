@@ -2,7 +2,7 @@
 
 *Run this transformation over each chapter file to generate a table for that chapter showing in which versions a paragraph segment was written or re-written.*
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xpath-default-namespace="http://www.tei-c.org/ns/1.0"
     xmlns:xs="http://www.w3.org/2001/XMLSchema"
