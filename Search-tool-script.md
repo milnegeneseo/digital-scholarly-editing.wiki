@@ -21,7 +21,7 @@ df = pd.read_csv(filename) # create dataframe from csv
 df = df.loc[0:, ('Full size', 'Huntington', 'InVersion', 'InParSegs', 'Notes')] # we only want these columns, in this order
 df['Full size'] = df['Full size'].str.replace(r'(https://cdm16003.contentdm.oclc.org/digital/iiif/p16003coll16/)(\d+)(/full/full/0/default.jpg)', r'<a href="\1\2\3" target="_blank">FS\2</a>') # create links from urls
 df['Huntington'] = df['Huntington'].str.replace(r'(https://cdm16003.contentdm.oclc.org/digital/collection/p16003coll16/id/)(\d+)', r'<a href="\1\2" target="_blank">H\2</a>') # create links from urls
-df.fillna('TBD', inplace=True) # we'd rather not have any empty cells
+df.fillna('-', inplace=True) # we'd rather not have any empty cells
 df['InParSegs'] = df['InParSegs'].str.replace(r'\n', r' ') # replace newline with space
 df['InParSegs'] = df['InParSegs'].str.replace(r'\*', r'NiW') # replace * with NiW = Not in Walden
 df['InParSegs'] = df['InParSegs'].str.strip() # trim leading and trailing space
