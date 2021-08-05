@@ -34,5 +34,5 @@ df['InParSegs'] = df['InParSegs'].str.replace(r'\*', r'NiW') # replace * with Ni
 df['InParSegs'] = df['InParSegs'].str.strip() # trim leading and trailing space
 df.rename(columns={'InVersion': 'In Versions', 'InParSegs': 'In Par Segs'}, inplace=True) # create friendlier names
 
-df.to_csv('/Users/schacht/Documents/WordPress/Digital_Thoreau/search_tool/table_' + timestr + '.csv', index=False) # write dataframe to csv
+df.to_csv('/path/to/desired/directory/myfile_' + timestr + '.csv', index=False) # write dataframe to csv
 ```
